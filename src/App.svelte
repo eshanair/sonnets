@@ -37,7 +37,7 @@
   </main>
 </div>
 
-<p class="signature">The Sonnet Project</p>
+<p class="signature">Sonnet Project</p>
 <button class="about-corner" onclick={openAbout}>about this site</button>
 
 {#if aboutOpen && aboutAnchor}

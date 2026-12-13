@@ -55,7 +55,7 @@
 <div class="list-view">
   <aside class="side">
     <div class="mobile-heading">
-      <span class="mobile-title">The Sonnet Project</span>
+      <span class="mobile-title">Sonnet Project</span>
       <button class="mobile-tagline" onclick={openAbout}>about this site</button>
     </div>
     <ImagePlaceholder />
